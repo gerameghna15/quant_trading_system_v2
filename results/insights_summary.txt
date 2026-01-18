@@ -1,0 +1,27 @@
+TASK 6.3 — INSIGHTS SUMMARY
+========================================
+
+Outlier Percentage (3-sigma): 0.0%
+
+Average PnL Comparison:
+- Normal profitable trades: 49.16
+- Outlier trades: Not applicable (no 3-sigma outliers)
+
+Regime Patterns (Profitable Trades):
+- Regime 1: 100.0%
+
+Time-of-Day Patterns:
+- No time-of-day concentration (no outliers detected)
+
+Implied Volatility (IV):
+- Avg IV (normal trades): 0.18
+- Avg IV (outliers): Not applicable
+
+Distinguishing Features:
+- Avg EMA gap (normal trades): 13.0692
+- EMA gap shows no extreme deviation (no outliers)
+
+Overall Interpretation:
+- No extreme profit outliers were identified.
+- Strategy performance is distributed across trades.
+- Indicates a stable, risk-controlled return profile.

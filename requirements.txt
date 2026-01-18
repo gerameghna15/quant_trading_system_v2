@@ -1,0 +1,26 @@
+# Python version
+# Recommended: Python 3.10
+
+# Core data handling
+pandas>=1.5
+numpy>=1.20
+scipy>=1.8
+
+# Visualization
+matplotlib>=3.6
+seaborn>=0.12
+
+# Machine Learning
+scikit-learn>=1.2
+xgboost>=1.7
+tensorflow>=2.12
+
+# Market data
+yfinance>=0.2
+
+# Options pricing & Greeks
+py_vollib>=1.0
+simplejson>=3.19
+
+# Regime detection
+hmmlearn>=0.3
