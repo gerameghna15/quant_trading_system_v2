@@ -24,3 +24,10 @@ simplejson>=3.19
 
 # Regime detection
 hmmlearn>=0.3
+
+joblib>=1.2
+
+tqdm
+
+jupyterlab>=3.0
+notebook>=6.0

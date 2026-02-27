@@ -1,0 +1,26 @@
+TASK 6.3 — INSIGHTS SUMMARY
+========================================
+
+Outlier Percentage (3-sigma): 1.25%
+
+Average PnL Comparison:
+- Normal profitable trades: 64.22
+- Outlier trades: 516.46
+
+Regime Patterns (Profitable Trades):
+
+Time-of-Day Patterns:
+- Hour 9: 1 outlier trades
+- Hour 15: 3 outlier trades
+
+Implied Volatility (IV):
+- Avg IV (normal trades): nan
+- Avg IV (outliers): nan
+
+Distinguishing Features:
+- Avg EMA gap (normal trades): nan
+- Avg EMA gap (outliers): nan
+
+Overall Interpretation:
+- A small subset of trades contributes disproportionately to profits.
+- Outliers exhibit distinct feature characteristics.

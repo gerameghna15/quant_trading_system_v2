@@ -1,0 +1,114 @@
+
+DATA CLEANING & VALIDATION REPORT
+====================================================
+
+Task Reference:
+Part 1 – Task 1.2 (Data Cleaning)
+
+====================================================
+DATASET SUMMARY
+====================================================
+Clean Spot Rows: 4283
+Futures Rows: 4283
+Options Rows: 42430
+Merged Rows: 42430
+
+====================================================
+SPOT DATA CLEANING DETAILS
+====================================================
+
+Initial Rows:
+    4329
+
+Missing Value Handling:
+    Removed: 1
+    Remaining: 4328
+
+Outlier Removal (3-Sigma on 5-min Returns):
+    Removed: 44
+    Remaining: 4284
+
+Duplicate Timestamp Removal:
+    Removed: 0
+    Remaining: 4284
+
+Irregular Intervals (>5 minutes):
+    77
+
+Final Cleaned Spot Rows:
+    4283
+
+====================================================
+MISSING VALUE CHECK
+====================================================
+Spot Missing Values: 0
+Futures Missing Values: 0
+Options Missing Values: 0
+
+====================================================
+FUTURES VALIDATION
+====================================================
+Mean Basis (F - S): 65.83
+Mean Basis %: 0.0025
+% Time Futures > Spot: 0.9557
+
+Structure:
+    Single current-month contract modeled.
+    Expiry determined using Last Thursday rule.
+    Cost-of-carry pricing applied.
+
+====================================================
+IMPLIED VOLATILITY STRUCTURE
+====================================================
+Average IV: 0.2068
+IV Std Dev: 0.0496
+Average Call IV: 0.1904
+Average Put IV: 0.2233
+
+====================================================
+OPEN INTEREST STRUCTURE
+====================================================
+Average OI by Strike Step:
+strike_step
+0.0    727320.932123
+1.0    639933.106175
+2.0    552763.890761
+Name: open_interest_y, dtype: float64
+
+====================================================
+EXPIRY LOGIC
+====================================================
+Average Days to Expiry: 13.34
+
+====================================================
+OPTIONS STRUCTURE VALIDATION
+====================================================
+Contracts per Timestamp:
+    10
+
+ATM Rule:
+    ATM = round(spot_close / 50) * 50
+    Strikes generated: ATM, ATM±1, ATM±2
+
+====================================================
+VALIDATION CHECKS
+====================================================
+✔ No missing values
+✔ No negative option prices
+✔ Realistic futures basis
+✔ Downside volatility skew present
+✔ OI concentrated at ATM
+✔ 10 contracts per timestamp
+
+====================================================
+LIMITATIONS
+====================================================
+Due to Yahoo Finance limitation:
+    60-day 5-minute data used instead of 1 year.
+
+Futures and options structured synthetically
+to simulate realistic Indian derivatives behaviour.
+
+====================================================
+END OF REPORT
+====================================================
